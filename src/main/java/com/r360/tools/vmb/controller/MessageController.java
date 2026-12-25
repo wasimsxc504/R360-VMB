@@ -18,7 +18,7 @@ import com.r360.tools.vmb.service.MessageService;
 import com.r360.tools.vmb.service.ThreadStatusService;
 import com.r360.tools.vmb.utility.EnumImple;
 
-
+//Message Controller
 @RestController
 public class MessageController {
 	
