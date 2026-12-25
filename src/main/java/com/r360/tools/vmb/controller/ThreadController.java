@@ -15,7 +15,7 @@ import com.r360.tools.vmb.model.Message;
 import com.r360.tools.vmb.service.MessageService;
 import com.r360.tools.vmb.service.ThreadStatusService;
 
-
+//Thread Controller
 @RestController
 public class ThreadController {
 	
