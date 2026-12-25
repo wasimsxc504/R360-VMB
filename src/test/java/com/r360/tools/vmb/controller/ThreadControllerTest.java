@@ -11,6 +11,7 @@ import org.springframework.test.web.servlet.request.MockMvcRequestBuilders;
 import com.mysql.jdbc.StringUtils;
 import com.r360.tools.vmb.VMBApplicationTests;
 
+//Thread Controller Test
 public class ThreadControllerTest extends VMBApplicationTests {
 	
 	 @Override
