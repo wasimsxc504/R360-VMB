@@ -15,6 +15,7 @@ import com.r360.tools.vmb.service.MessageService;
 import com.r360.tools.vmb.service.ResponseService;
 import com.r360.tools.vmb.service.ThreadStatusService;
 
+//Response Controller
 @RestController
 public class ResponseController {
 
