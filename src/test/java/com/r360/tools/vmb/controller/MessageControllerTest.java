@@ -11,6 +11,7 @@ import org.springframework.test.web.servlet.request.MockMvcRequestBuilders;
 import com.r360.tools.vmb.VMBApplicationTests;
 import com.r360.tools.vmb.model.Message;
 
+//Message Controller Test
 public class MessageControllerTest extends VMBApplicationTests {
 	
 	 @Override
